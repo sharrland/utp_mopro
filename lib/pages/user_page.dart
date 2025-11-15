@@ -75,7 +75,7 @@ class UserPage extends StatelessWidget {
             ),
           ),
 
-          // Bagian isi kosong
+          // Bagian isi 
           Expanded(
             child: Container(color: Colors.white),
           ),
