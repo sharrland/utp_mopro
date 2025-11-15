@@ -52,7 +52,7 @@ class SettingPage extends StatelessWidget {
 
               const SizedBox(height: 40),
 
-              // ======== Edit Akun ========
+              // Edit Akun
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -89,7 +89,7 @@ class SettingPage extends StatelessWidget {
 
               const SizedBox(height: 30),
 
-              // ======== Ubah Password ========
+              // Ubah Password
               Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -126,7 +126,7 @@ class SettingPage extends StatelessWidget {
 
               const SizedBox(height: 40),
 
-              // ======== Bar Tengah ========
+              // Bar Tengah
               Center(
                 child: Container(
                   height: 25,
@@ -140,7 +140,7 @@ class SettingPage extends StatelessWidget {
 
               const Spacer(),
 
-              // ======== Logout ========
+              // Logout 
               Center(
                 child: GestureDetector(
                   onTap: () {
