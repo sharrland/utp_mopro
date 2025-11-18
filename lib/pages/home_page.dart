@@ -6,7 +6,7 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: Text("Halaman Home"),
+      child: Text("Home Page"),
     );
   }
 }
