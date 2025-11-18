@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:utp_mopro/pages/login_page.dart';
-import 'user_page.dart';
 import 'edit_account_page.dart';
 import 'change_password_page.dart';
 
@@ -17,16 +16,12 @@ class SettingPage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // ======== HEADER ========
               Row(
                 children: [
                   // Bulat kecil kiri atas (klik ke UserPage)
                   GestureDetector(
                     onTap: () {
-                      Navigator.pushReplacement(
-                        context,
-                        MaterialPageRoute(builder: (_) => const UserPage()),
-                      );
+                      Navigator.pop(context);
                     },
                     child: Container(
                       width: 25,
