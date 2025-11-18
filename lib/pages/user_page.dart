@@ -9,7 +9,6 @@ class UserPage extends StatelessWidget {
     return SafeArea(
       child: Column(
         children: [
-          // Bagian atas
           Padding(
             padding: const EdgeInsets.all(16.0),
             child: Stack(
@@ -75,7 +74,6 @@ class UserPage extends StatelessWidget {
             ),
           ),
 
-          // Bagian isi 
           Expanded(
             child: Container(color: Colors.white),
           ),
