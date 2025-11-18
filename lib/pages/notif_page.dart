@@ -6,7 +6,7 @@ class NotifPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: Text("Notifikasi Page"),
+      child: Text("Halaman Notifikasi"),
     );
   }
 }
