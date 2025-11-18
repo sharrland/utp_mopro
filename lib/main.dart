@@ -3,6 +3,8 @@ import 'pages/home_page.dart';
 import 'pages/chat_page.dart';
 import 'pages/notif_page.dart';
 import 'pages/user_page.dart';
+import 'pages/login_page.dart';
+import 'pages/registrasi_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -13,9 +15,14 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: MainPage(),
+      initialRoute: '/login',
+      routes: {
+        '/login': (context) => const LoginPage(),
+        '/register': (context) => const RegisterPage(),
+        '/home': (context) => const MainPage(),
+      },
     );
   }
 }
@@ -41,7 +48,7 @@ class _MainPageState extends State<MainPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       body: _pages[_selectedIndex],
-      // bottom navigation 
+
       bottomNavigationBar: Container(
         height: 60,
         color: Colors.grey[300],
